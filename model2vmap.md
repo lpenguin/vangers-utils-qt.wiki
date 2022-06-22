@@ -32,7 +32,7 @@ By default all data would be converted to *high* level. But user can add `--dete
 ## Input
 * Input file must be a valid Wavefront .obj file. 
 * You can mark an object as "lower level" in the .obj by adding "down" to the object name, for example: `Dirt_down`.
-* You can set the terrain index in the material name. For example: all triangles having "terrain0.mysupermaterial" would have `terrain=0`
+* You can set the terrain index in the material name. For example: all triangles having "terrain0.mysupermaterial" material would have `terrain=0`
 
 ## Output
 Output directory would contain per-level heightmaps and materials in PNG format and Vangers `VMP` level. 
