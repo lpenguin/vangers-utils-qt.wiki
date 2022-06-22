@@ -1,5 +1,5 @@
 ```bash
-Usage: C:\Users\Nikita\Downloads\VangersUtils-0.1.8-modularv9-win64\model2vmap.exe [options] input output-dir
+Usage: model2vmap [options] input output-dir
 OBJ to vmap converter
 
 Options:
